@@ -1,4 +1,4 @@
-On October 13th of 2015, we embarked on a new adventure.  That, you see.. is the day we picked up our first Tesla electric vehicle!  A 2015 Tesla Model S 90D.  But you see, we are a bit atypical in that we also travel the country full time in a motor coach.  Initially, we thought we could charge the Tesla off of the RV-30 amp plug while we power the coach off of the 50 amp connection.  This ultimately did not work out so well.
+On October 13th of 2015, we embarked on a new adventure.  That, you see.. is the day we picked up our first Tesla electric vehicle!  A 2015 Tesla Model S 90D.  But, we are a bit atypical in that we also travel the country full time in a motor coach.  Initially, we thought we could charge the Tesla off of the RV-30 amp plug while we power the coach off of the 50 amp connection.  This ultimately did not work out so well.
 
 There were a few issues with the 30 + 50 amp plug use.
 <ul>
