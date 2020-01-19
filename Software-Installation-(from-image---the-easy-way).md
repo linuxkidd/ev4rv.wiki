@@ -31,7 +31,8 @@
  	<li>Place the following contents into the wpa_supplicant.conf file:
 <pre>ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
-country=USnetwork={
+country=US
+network={
   ssid="Name of your WiFi"
   psk="Password for your WiFi"
 }</pre>
