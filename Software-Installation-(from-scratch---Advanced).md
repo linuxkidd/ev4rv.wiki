@@ -1,0 +1,80 @@
+<h3>Installation Procedure (from scratch - Advanced)</h3>
+<ol>
+ 	<li>Insert the microSD card into your computer
+<ul>
+ 	<li>You may need either a USB adapter, or a microSD to SD adapter depending on if your computer has a built in SD card reader.</li>
+ 	<li>If Windows asks to format the card, just ignore it and close the dialog.</li>
+</ul>
+</li>
+ 	<li>Download the following:
+<ul>
+ 	<li>Etcher from <a href="https://www.balena.io/etcher/">Balena</a></li>
+ 	<li>Raspbian Lite from <a href="https://www.raspberrypi.org/downloads/raspbian/">Raspbian Download</a>
+<ul>
+ 	<li>Use the 'Download ZIP' link</li>
+</ul>
+</li>
+ 	<li>If using Windows, also download <a href="https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe">Putty.exe</a></li>
+</ul>
+</li>
+ 	<li>Install and Launch Etcher by running the downloaded etcher file</li>
+ 	<li>In Etcher, select the raspbian-lite zip file to flash</li>
+ 	<li>Ensure your microSD card is selected</li>
+ 	<li>Click 'Flash!' in Etcher
+<ul>
+ 	<li>Monitor and wait for the flash to complete.</li>
+</ul>
+</li>
+ 	<li>Remove the microSD card, then re-insert it</li>
+ 	<li>If using Windows, it may prompt you to format part of the SD card, ignore it and close the format dialog.</li>
+ 	<li>Create two files on the 'boot' partition of the SD card:
+<ol style="list-style-type: lower-alpha;">
+ 	<li>First, create a file named 'ssh'.
+<strong>Note:</strong> On Windows, the easiest way to accomplish this is to open 'notepad', then click 'File' -&gt; 'Save as', browse to the 'boot' partition and in the 'Filename' area, type "ssh" (including the double quotes), otherwise, the file will end up having a .txt extension if you do not use the double-quotes.</li>
+ 	<li>Second, create a file named <code>wpa_supplicant.conf</code> on the 'boot' partition of the SD card.
+<ul>
+ 	<li>Place the following contents into the wpa_supplicant.conf file:
+<pre>ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=US
+network={
+  ssid="Name of your WiFi"
+  psk="Password for your WiFi"
+}</pre>
+</li>
+ 	<li>Ensure you provide the correct WiFi network name and password in the 'ssid' and 'psk' fields respectively.</li>
+ 	<li>The WiFi network name and password must match exactly, otherwise the Raspberry Pi will not join the network.</li>
+ 	<li>Once the file is saved, close the editor</li>
+</ul>
+</li>
+</ol>
+</li>
+ 	<li>Safely remove the microSD card from your computer</li>
+ 	<li>Insert the microSD card into the Raspberry Pi</li>
+ 	<li>Power up the Raspberry Pi</li>
+ 	<li>After a couple of minutes, look for the Raspberry Pi on your network
+<ul>
+ 	<li>The easiest method is to log into your WiFi router or Hotspot and look at the 'Clients' list.</li>
+ 	<li>For Windows, you may use <a href="https://www.advanced-ip-scanner.com/">Advanced IP Scanner</a> software for free and look for 'Raspberry Pi Foundation' in the 'Manufacturer' field after a scan completes.</li>
+ 	<li>For Mac OS, you can initially use the name <code>raspberrypi.local</code> instead of the IP. Once connected, you can confirm the IP address by typing <code>ip a s wlan0</code> and looking for the <code>inet</code> line to identify the address
+( example: <code>inet 192.168.1.5/24...</code> The IP is 192.168.1.5 )</li>
+</ul>
+</li>
+ 	<li>SSH to the Raspberry Pi
+<ul>
+ 	<li>On Windows, launch 'Putty', and enter the IP address from step 11, and click 'Connect'</li>
+ 	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code>
+<ul>
+ 	<li>Where 'IP' is the ip from step 11 or the hostname <code>raspberrypi.local</code></li>
+ 	<li>Don't forget to press enter on the 'ssh' command.</li>
+</ul>
+</li>
+ 	<li>Use the Username pi</li>
+ 	<li>Use the Password raspberry</li>
+</ul>
+</li>
+ 	<li>Update the Raspbian OS using the following commands:
+<code>sudo apt update &amp;&amp; sudo apt -y upgrade</code></li>
+ 	<li>Install 'mosquitto' mqtt service
+<code>sudo apt -y install mosquitto</code></li>
+</ol>
