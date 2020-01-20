@@ -1,5 +1,10 @@
 <h3>Parts List:</h3>
 <ul>
+ 	<li>An existing WiFi network in your RV!
+        <ul><li>This part is critical.  The devices used for this project talk over WiFi.  This could be an always-on Hotspot from a Cellular Carrier for example.</li>
+            <li>This <strong>CAN NOT</strong> be campground WiFi.  You must use a separate network internal to your RV for this to work properly.</li>
+        </ul>
+ 	</li>
  	<li><a href="https://circuitsetup.us/index.php/product/split-single-phase-real-time-whole-house-energy-meter-kit-programmed-esp32-2-cts-abs-box/">CircuitSetup Split Single Phase Real Time Whole House Energy Monitor Kit</a>
 <ul>
  	<li>Be sure to include the '9v AC Transformer' -- Note that this is AC, not DC powered.</li>
