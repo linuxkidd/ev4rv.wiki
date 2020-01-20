@@ -26,3 +26,12 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
  	<dt>What about EVs that need a <a href="https://en.wikipedia.org/wiki/Type_2_connector">Type 2 Mennekes</a> plug?</dt>
  	<dd>The shop for the EVSE we use (OpenEVSE) does list a <a href="https://store.openevse.com/products/advanced-series-32a-iec-type-2-kit-bundle">Mennekes Kit bundle</a>. It does not include the input power cord, nor do they seem to offer one fully assembled. However, if you're comfortable putting the kit together, it <i>should</i> work. Since we have no experience with Type 2 Mennekes vehicles, we simply cannot guarantee comparability.</dd>
 </dl>
+
+<h3>Theory of Operation</h3>
+<ol>
+ 	<li>The House Energy Monitor device monitors the current used by the coach.</li>
+ 	<li>It provides these readings to the Raspberry Pi</li>
+ 	<li>The software running on the Raspberry Pi receives notice of the current use change and recalculates the amount that's left over for the EV to charge with.</li>
+ 	<li>The software publishes the new EV charge limit for the OpenEVSE to use.</li>
+ 	<li>The OpenEVSE unit sends the new EV charge limit to your EV.</li>
+</ol>
