@@ -1,5 +1,5 @@
 <h3>Parts List:</h3>
-<ul>
+<ol>
  	<li><strong>An existing WiFi network in your RV!</strong>
         <ul><li>This part is critical.  The devices used for this project talk over WiFi.  This could be an always-on Hotspot from a Cellular Carrier or anything more elaborate.</li>
             <li>This <strong>CAN NOT</strong> be campground WiFi.  You must use a separate network internal to your RV for this to work properly.</li>
@@ -34,4 +34,4 @@
  	<li>Technically, any computer that you want to keep on all the time, that can run an <a href="http://mqtt.org/">MQTT</a> server and <a href="https://nodered.org/">NodeRED</a> will work just fine. And if you knew what those services were before clicking their respective links, you can likely skip the Raspberry Pi and use whatever computer you like.</li>
 </ul>
 </li>
-</ul>
+</ol>
