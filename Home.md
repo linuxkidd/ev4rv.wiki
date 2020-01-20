@@ -30,8 +30,8 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
 <h3>Theory of Operation</h3>
 <ol>
  	<li>The House Energy Monitor device monitors the current used by the coach.</li>
- 	<li>It provides these readings to the Raspberry Pi</li>
+ 	<li>It provides these readings to the Raspberry Pi via your existing WiFi network.</li>
  	<li>The software running on the Raspberry Pi receives notice of the current use change and recalculates the amount that's left over for the EV to charge with.</li>
- 	<li>The software publishes the new EV charge limit for the OpenEVSE to use.</li>
+ 	<li>The software publishes the new EV charge limit via your existing WiFi network for the OpenEVSE to use.</li>
  	<li>The OpenEVSE unit sends the new EV charge limit to your EV.</li>
 </ol>
