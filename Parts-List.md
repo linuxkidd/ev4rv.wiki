@@ -1,7 +1,7 @@
 <h3>Parts List:</h3>
 <ul>
  	<li>An existing WiFi network in your RV!
-        <ul><li>This part is critical.  The devices used for this project talk over WiFi.  This could be an always-on Hotspot from a Cellular Carrier for example.</li>
+        <ul><li>This part is critical.  The devices used for this project talk over WiFi.  This could be an always-on Hotspot from a Cellular Carrier or anything more elaborate.</li>
             <li>This <strong>CAN NOT</strong> be campground WiFi.  You must use a separate network internal to your RV for this to work properly.</li>
         </ul>
  	</li>
