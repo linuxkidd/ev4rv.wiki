@@ -9,7 +9,7 @@
  	<li>Download the following:
 <ul>
  	<li>Etcher from <a href="https://www.balena.io/etcher/">Balena</a></li>
- 	<li>Installation image from <a href="https://TurtleHerding.com/downloads/ev4rv.2020-01-18.zip">TurtleHerding.com</a></li>
+ 	<li>Installation image from --link coming soon--</li>
 </ul>
 </li>
  	<li>Install and Launch Etcher by running the downloaded etcher file</li>
