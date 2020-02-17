@@ -62,10 +62,10 @@ network={
 </li>
  	<li>SSH to the Raspberry Pi
 <ul>
- 	<li>On Windows, launch 'Putty', and enter the IP address from step 11, and click 'Connect'</li>
+ 	<li>On Windows, launch 'Putty', and enter the IP address from step 13, and click 'Connect'</li>
  	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code>
 <ul>
- 	<li>Where 'IP' is the ip from step 11 or the hostname <code>raspberrypi.local</code></li>
+ 	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code></li>
  	<li>Don't forget to press enter on the 'ssh' command.</li>
 </ul>
 </li>
@@ -73,8 +73,10 @@ network={
  	<li>Use the Password raspberry</li>
 </ul>
 </li>
- 	<li>Update the Raspbian OS using the following commands:
+ 	<li>Update the Raspbian OS using the following commands:<br />
 <code>sudo apt update &amp;&amp; sudo apt -y upgrade</code></li>
- 	<li>Install 'mosquitto' mqtt service
-<code>sudo apt -y install mosquitto</code></li>
+ 	<li>Install EV4RV:<br />
+<code>curl -sL https://github.com/linuxkidd/ev4rv/raw/master/Install_EV4RV_base.sh | /usr/bin/bash</code></li>
+ 	<li>Once complete, point your web browser to the Pi's IP address determined by step 13.<br />
+<strong>Example:</strong> http://192.168.1.5</li>
 </ol>
