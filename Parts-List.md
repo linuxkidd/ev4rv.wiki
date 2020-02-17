@@ -45,7 +45,7 @@
 <li>Option 1: The non-stealth, easy way:
 <ul>
 <li>A <a href='https://amzn.to/38DNRsS'>NEMA 14-50 splitter</a></li>
-<li>A NEMA 14-50 Extension: <a href='https://amzn.to/2UWRsho'>15 ft</a> / <a href='https://amzn.to/38MQLLC'>30 ft</a> / <a href='https://amzn.to/2P2LLL7'>50 ft</a> -- your choice, but shortest for your use is better to minimize power loss</li>
+<li>A NEMA 14-50 Extension: <a href='https://amzn.to/2UWRsho'>15 ft</a> / <a href='https://amzn.to/38MQLLC'>30 ft</a> / <a href='https://amzn.to/2P2LLL7'>50 ft</a> -- your choice</li>
 </ul>
 </li>
 <li>Option 2: The Stealth, but more complex way:
