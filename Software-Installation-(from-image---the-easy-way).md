@@ -55,4 +55,6 @@ network={
 ( example: <code>inet 192.168.1.5/24...</code> The IP is 192.168.1.5 )</li>
 </ul>
 </li>
+ 	<li>In your web browser, enter the IP address found from the previous step in the address bar.<br />
+<strong>Example:</strong> http://192.168.1.5</li>
 </ol>
