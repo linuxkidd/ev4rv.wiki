@@ -4,11 +4,11 @@ As detailed in the <a href="/linuxkidd/ev4rv/wiki/Parts-List">Parts List</a>, yo
 <li>Pick your installation location.  Possible options:
 <ul>
 <li>The RV Breaker panel: This is a fairly convenient location with easy access to the incoming power wires.<br />
-<img src="/linuxkidd/ev4rv/raw/master/images/Breaker_Panel_thumbnail.jpg" alt="Breaker Box"/></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/Locations/Breaker_Panel_thumbnail.jpg" alt="Breaker Box"/></li>
 <li>The output of your Auto Transfer Switch: Another convenient location.
-<img src="/linuxkidd/ev4rv/raw/master/images/ATS_thumbnail.jpg" alt="Auto Transfer Switch output"/></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/Locations/ATS_thumbnail.jpg" alt="Auto Transfer Switch output"/></li>
 <li>The output of your newly installed Load Center: If you go with the stealth install, you can put the current clamps on the output of the RV output double pole breaker.
-<img src="/linuxkidd/ev4rv/raw/master/images/Load_Center_thumbnail.jpg" alt="Load Center RV Output"/></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/Locations/Load_Center_thumbnail.jpg" alt="Load Center RV Output"/></li>
 </ul>
 <li>Disable any Automatic Generator Start system you may have on your RV.</li>
 <li><strong>Turn off</strong> your RV's shore power breaker at the pedestal.</li>
