@@ -34,7 +34,8 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
  	<li>It provides these readings to the Raspberry Pi via your existing WiFi network.</li>
  	<li>The software running on the Raspberry Pi receives notice of the current use change and recalculates the amount that's left over for the EV to charge with.</li>
  	<li>The software publishes the new EV charge limit via your existing WiFi network for the OpenEVSE to use.</li>
- 	<li>The OpenEVSE unit sends the new EV charge limit to your EV.</li>
+ 	<li>The OpenEVSE unit sends the new EV charge limit to your EV.
+</li>
 </ol>
-
+<strong>NOTE:</strong> If the EV4RV software doesn't receive an update from the Coach Energy Monitor device for 30 seconds, it will disable the OpenEVSE so that your vehicle stops charging and prevents tripping the power pedestal breaker.<br /><br />
 You can use the <strong>'Pages'</strong> list at the right to see more details.
