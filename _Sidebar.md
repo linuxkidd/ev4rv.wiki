@@ -3,4 +3,4 @@
 1. [Software Installation](/linuxkidd/ev4rv/wiki/Software-Installation)
 1. [Home Energy Monitor Kit - Physical Installation](/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation)
 1. [Home Energy Monitor Kit - Initial Configuration](/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration)
-1. [OpenEVSE - Initial Configuration]()
+1. [OpenEVSE - Initial Configuration](/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration)
