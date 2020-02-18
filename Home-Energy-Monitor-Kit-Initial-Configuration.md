@@ -9,7 +9,7 @@ On first boot, ESP should broadcast a WiFI network called <code>emonESP_XXX</cod
 <ol>
 <li>Select your WiFi network from list of available networks</li>
 <li>Enter WiFi Passkey then click <code>Connect</code><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/wifi-scan.png" alt="Wifi setup"></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/EmonESP/wifi-scan.png" alt="Wifi setup"></li>
 
 <li>emonESP should now connect to local wifi network and return local IP address.</li>
 <li>Browse to local IP address by clicking the hyperlink (assuming your computer is on the same WiFi network) On future boots EmonESP will automatically connect to this network.</li>
@@ -19,14 +19,14 @@ On first boot, ESP should broadcast a WiFI network called <code>emonESP_XXX</cod
 
 <strong>If re-connection fails (e.g. network cannot be found) the EmonESP will automatically revert back to WiFi AP mode after a short while to allow a new network to be re-configued if required. Re-connection to existing network will be attempted every 5min.</strong>
 
-<img src="/linuxkidd/ev4rv/raw/master/images/wifi.png" alt="Wifi setup"/>
+<img src="/linuxkidd/ev4rv/raw/master/images/EmonESP/wifi.png" alt="Wifi setup"/>
 
 
 <h3>Section 3. MQTT</h3>
 <ol>
 <li>Enter Raspberry Pi IP address in the <code>MQTT Server</code> field.</li>
 <li>In the <code>MQTT Base-topic*:</code> field, enter <code>powermon</code><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/mqtt.png" alt="MQTT Setup"/></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/EmonESP/mqtt.png" alt="MQTT Setup"/></li>
 <li>Click <code>Connect</code> or <code>Save</code> button</li>
 <li>After a few seconds <code>Connected: No</code> should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
 </ol>
