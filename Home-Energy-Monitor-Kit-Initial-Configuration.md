@@ -23,11 +23,11 @@ On first boot, ESP should broadcast a WiFI network called <code>emonESP_XXX</cod
 
 
 <h3>Section 3. MQTT</h3>
-<img src="/linuxkidd/ev4rv/raw/master/images/mqtt.png" alt="MQTT Setup"/>
 <ol>
 <li>Enter Raspberry Pi IP address in the <code>MQTT Server</code> field.</li>
-<li>In the <code>MQTT Base-topic*:</code> field, enter <code>powermon</code></li>
+<li>In the <code>MQTT Base-topic*:</code> field, enter <code>powermon</code><br />
+<img src="/linuxkidd/ev4rv/raw/master/images/mqtt.png" alt="MQTT Setup"/></li>
 <li>Click <code>Connect</code> or <code>Save</code> button</li>
-<li>After a few seconds `Connected: No` should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
+<li>After a few seconds <code>Connected: No</code> should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
 </ol>
 
