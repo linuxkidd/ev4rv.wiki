@@ -21,3 +21,15 @@ This area also shows the RV Maximum Current in use, the proposed EVSE Limit, and
 This area provides a graph of the last 30 minutes of Current usage for Leg 1, Leg 2 and your OpenEVSE.  Also reported here is the Charge Rate of your EVSE in Miles per Hour, how much energy has been added in kW and Miles.  The reset button clears the 'Added' section.
 </li>
 </ol>
+<h2>Is that it?</h2>
+<strong>Almost...</strong><br />
+There are two more screens accessed via the menu.  To open the menu, click or touch the 3 horizontal bars at the top right.<br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Menu.jpg" alt="EV4RV Menu"/>
+<hr />
+<strong>On the 'Settings' page, you'll find:</strong><br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-EV_Settings.jpg" alt="EV4RV Settings"/><br />
+This page allows configuring the efficiency of your EV.  This setting is critical for the charge 'Miles per Hour' estimation to be accurate.
+<hr />
+<strong>And the 'Logs' page contains:</strong><br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Settings"/><br />
+Here you'll find notices of instances where the CircuitSetup Energy Monitor may have disconnected.  As a safety feature, if there are no readings for 30 seconds, EV4RV disables the OpenEVSE power output to prevent tripping the breaker in absence of data.
