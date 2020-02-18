@@ -13,7 +13,7 @@ On first boot, OpenEVSE should broadcast a WiFI network called <code>OpenEVSE_XX
 <strong>Password:</strong> <code>openevse</code></li>
 <li>Select your WiFi network from list of available networks</li>
 <li>Enter WiFi Passkey then click <code>Connect</code><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/openevse_wifi-scan.png" alt="Wifi setup"></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/OpenEVSE/wifi-scan.png" alt="Wifi setup"></li>
 
 <li>OpenEVSE should now connect to local wifi network and return local IP address.</li>
 <li>Browse to local IP address by clicking the hyperlink (assuming your computer is on the same WiFi network) On future boots OpenEVSE will automatically connect to this network.</li>
@@ -30,7 +30,7 @@ On first boot, OpenEVSE should broadcast a WiFI network called <code>OpenEVSE_XX
 <li>Check the `Enable MQTT` checkbox</li>
 <li>Enter Raspberry Pi IP address in the <code>Host*:</code> field.</li>
 <li>In the <code>Base-topic*:</code> field, enter <code>openevse</code><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/openevse_mqtt.png" alt="MQTT Setup"/></li>
+<img src="/linuxkidd/ev4rv/raw/master/images/OpenEVSE/mqtt.png" alt="MQTT Setup"/></li>
 <li>Click the <code>Connect</code> or <code>Save</code> button</li>
 <li>After a few seconds <code>Connected: No</code> should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
 </ol>
