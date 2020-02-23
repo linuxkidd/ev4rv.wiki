@@ -34,3 +34,12 @@ On first boot, OpenEVSE should broadcast a WiFI network called <code>OpenEVSE_XX
 <li>Click the <code>Connect</code> or <code>Save</code> button</li>
 <li>After a few seconds <code>Connected: No</code> should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
 </ol>
+
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">&lt;&lt; Previous: HEM: Initial Config</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Final-Setup-and-Ongoing-Maintenance">Final Setup :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
