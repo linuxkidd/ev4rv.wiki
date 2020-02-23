@@ -1,3 +1,12 @@
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Parts-List">&lt;&lt; Previous: Parts List</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation">Physical Installation :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
+
 <h3>Software Installation Procedure</h3>
 <ol>
  	<li>Insert the microSD card into your computer
