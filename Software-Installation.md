@@ -82,3 +82,11 @@ chmod 755 Install_EV4RV_base.sh
  	<li>Once complete, point your web browser to the Pi's IP address determined by step 13.<br />
 <strong>Example:</strong> http://192.168.1.5</li>
 </ol>
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Parts-List">&lt;&lt; Previous: Parts List</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation">Physical Installation :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
