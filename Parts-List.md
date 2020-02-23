@@ -59,3 +59,11 @@
 </ul>
 </li>
 </ol>
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/">&lt;&lt; Previous: Introduction</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Software-Installation">Software Installation :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
