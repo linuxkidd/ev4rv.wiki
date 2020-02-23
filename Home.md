@@ -23,9 +23,9 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
  	<dt>How do you keep the breaker from tripping when the load changes?</dt>
  	<dd>That's where a bit of hardware and a bit of software come in. Keep reading...</dd>
  	<dt>Which Electric Vehicles will this work for? Only a Tesla?</dt>
- 	<dd>Actually, this setup will work with the parts listed below for any EV that has an ability to charge from a <a href="https://en.wikipedia.org/wiki/SAE_J1772">J1772 plug</a>. This includes practically every EV sold in the US. However, you should confirm your EV can use a <a href="https://en.wikipedia.org/wiki/SAE_J1772">J1772 plug</a> for charging <strong>BEFORE</strong> purchasing any equipment for this project.</dd>
- 	<dt>What about EVs that need a <a href="https://en.wikipedia.org/wiki/Type_2_connector">Type 2 Mennekes</a> plug?</dt>
- 	<dd>The shop for the EVSE we use (OpenEVSE) does list a <a href="https://store.openevse.com/products/advanced-series-32a-iec-type-2-kit-bundle">Mennekes Kit bundle</a>. It does not include the input power cord, nor do they seem to offer one fully assembled. However, if you're comfortable putting the kit together, it <i>should</i> work. Since we have no experience with Type 2 Mennekes vehicles, we simply cannot guarantee comparability.</dd>
+ 	<dd>Actually, this setup will work with the parts listed below for any EV that has an ability to charge from a <a href="https://en.wikipedia.org/wiki/SAE_J1772" target="_blank">J1772 plug</a>. This includes practically every EV sold in the US. However, you should confirm your EV can use a <a href="https://en.wikipedia.org/wiki/SAE_J1772">J1772 plug</a> for charging <strong>BEFORE</strong> purchasing any equipment for this project.</dd>
+ 	<dt>What about EVs that need a <a href="https://en.wikipedia.org/wiki/Type_2_connector" target="_blank">Type 2 Mennekes</a> plug?</dt>
+ 	<dd>The shop for the EVSE we use (OpenEVSE) does list a <a href="https://store.openevse.com/products/advanced-series-32a-iec-type-2-kit-bundle" target="_blank">Mennekes Kit bundle</a>. It does not include the input power cord, nor do they seem to offer one fully assembled. However, if you're comfortable putting the kit together, it <i>should</i> work. Since we have no experience with Type 2 Mennekes vehicles, we simply cannot guarantee comparability.</dd>
 </dl>
 
 <h3>Theory of Operation</h3>
@@ -39,3 +39,4 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
 </ol>
 <strong>NOTE:</strong> If the EV4RV software doesn't receive an update from the Coach Energy Monitor device for 30 seconds, it will disable the OpenEVSE so that your vehicle stops charging and prevents tripping the power pedestal breaker.<br /><br />
 You can use the <strong>Table of Contents</strong> at the right to see more details.
+<div width='100%'><div float='right'><a href="/linuxkidd/ev4rv/wiki/Parts-List">Next: Parts List</div></div>
