@@ -2,6 +2,6 @@
 1. [Parts List](/linuxkidd/ev4rv/wiki/Parts-List)
 1. [Software Installation](/linuxkidd/ev4rv/wiki/Software-Installation)
 1. [HEM: Physical Install](/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation)
-1. [HEM: Initial Config](/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration)
-1. [OpenEVSE: Initial Config](/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration)
+1. [HEM: Configuration](/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration)
+1. [OpenEVSE: Configuration](/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration)
 1. [Final Setup and Ongoing Maintenance](/linuxkidd/ev4rv/wiki/Final-Setup-and-Ongoing-Maintenance)
