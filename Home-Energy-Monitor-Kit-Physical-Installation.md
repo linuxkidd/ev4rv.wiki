@@ -24,3 +24,12 @@ As detailed in the <a href="/linuxkidd/ev4rv/wiki/Parts-List">Parts List</a>, yo
 <li>Plug the RV Power cord back into the power pedestal.</li>
 <li>Turn on the RV Power breaker at the power pedestal.</li>
 </ol>
+
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Software-Installation">&lt;&lt; Previous: Software Installation</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">HEM: Configuration :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
