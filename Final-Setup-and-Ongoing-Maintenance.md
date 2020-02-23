@@ -1,3 +1,11 @@
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration">&lt;&lt; Previous: OpenEVSE: Configuration</a></td>
+  </tr>
+</table>
+</div>
+
 Congratulations on making it this far!  Believe it or not, you're pretty well done.  Now, it's time to check that everything is talking as expected and learn how to handle ongoing configuration of the EV4RV Software so you don't trip your pedestal breaker.
 
 <ol>
@@ -33,3 +41,11 @@ This page allows configuring the efficiency of your EV.  This setting is critica
 <strong>And the 'Logs' page contains:</strong><br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Settings"/><br />
 Here you'll find notices of instances where the CircuitSetup Energy Monitor may have disconnected.  As a safety feature, if there are no readings for 30 seconds, EV4RV disables the OpenEVSE power output to prevent tripping the breaker in absence of data.
+
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration">&lt;&lt; Previous: OpenEVSE: Configuration</a></td>
+  </tr>
+</table>
+</div>
