@@ -31,3 +31,11 @@ On first boot, ESP should broadcast a WiFI network called <code>emonESP_XXX</cod
 <li>After a few seconds <code>Connected: No</code> should change to <code>Connected: Yes</code> if connection is successful. Re-connection will be attempted every 10s.</li>
 </ol>
 
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation">&lt;&lt; Previous: HEM: Physical Install</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration">OpenEVSE: Configuration :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
