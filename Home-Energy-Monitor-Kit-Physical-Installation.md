@@ -1,3 +1,12 @@
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Software-Installation">&lt;&lt; Previous: Software Installation</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">HEM: Configuration :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
+
 As detailed in the <a href="/linuxkidd/ev4rv/wiki/Parts-List">Parts List</a>, you'll need a <a href="https://circuitsetup.us/index.php/product/split-single-phase-real-time-whole-house-energy-meter-kit-programmed-esp32-2-cts-abs-box/">CircuitSetup Split Single Phase Real Time Whole House Energy Monitor Kit</a>.  This kit is relatively easy to install but care must be taken since all of your RV's power flows through the installation area.
 
 <ol>
