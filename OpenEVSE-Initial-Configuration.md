@@ -1,3 +1,11 @@
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">&lt;&lt; Previous: HEM: Configuration</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Final-Setup-and-Ongoing-Maintenance">Final Setup :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
 In order for the software on the Raspberry Pi to control the current limit for your EV, you must configure the <a href="https://store.openevse.com/products/advanced-station">OpenEVSE Advanced Charging Station</a> to connect to your existing WiFi and provide it with the Raspberry Pi's IP address and MQTT topic.  If that sounds like Latin, no worries, we'll give you step by step instructions.
 
 <h2>First Setup</h2>
@@ -38,7 +46,7 @@ On first boot, OpenEVSE should broadcast a WiFI network called <code>OpenEVSE_XX
 <div width=100% align=center>
 <table>
   <tr>
-    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">&lt;&lt; Previous: HEM: Initial Config</a></td>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Initial-Configuration">&lt;&lt; Previous: HEM: Configuration</a></td>
     <td align="right"><a href="/linuxkidd/ev4rv/wiki/Final-Setup-and-Ongoing-Maintenance">Final Setup :Next &gt;&gt;</a></td>
   </tr>
 </table>
