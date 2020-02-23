@@ -39,4 +39,11 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
 </ol>
 <strong>NOTE:</strong> If the EV4RV software doesn't receive an update from the Coach Energy Monitor device for 30 seconds, it will disable the OpenEVSE so that your vehicle stops charging and prevents tripping the power pedestal breaker.<br /><br />
 You can use the <strong>Table of Contents</strong> at the right to see more details.
-<div width='100%'><div align='right'><a href="/linuxkidd/ev4rv/wiki/Parts-List">Next: Parts List</a></div></div>
+
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/Parts-List">Parts List :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
