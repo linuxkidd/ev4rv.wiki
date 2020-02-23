@@ -1,3 +1,11 @@
+<div width=100% align=center>
+<table>
+  <tr>
+    <td align="left"><a href="/linuxkidd/ev4rv/wiki/Home-Energy-Monitor-Kit-Physical-Installation">&lt;&lt; Previous: HEM: Physical Install</a></td>
+    <td align="right"><a href="/linuxkidd/ev4rv/wiki/OpenEVSE-Initial-Configuration">OpenEVSE: Configuration :Next &gt;&gt;</a></td>
+  </tr>
+</table>
+</div>
 In order for the software on the Raspberry Pi to have access to the current readings for your coach, you must configure the <a href="https://circuitsetup.us/index.php/product/split-single-phase-real-time-whole-house-energy-meter-kit-programmed-esp32-2-cts-abs-box/">CircuitSetup Split Single Phase Real Time Whole House Energy Monitor Kit</a> to connect to your existing WiFi and provide it with the Raspberry Pi's IP address and MQTT topic.  If that sounds like Greek, no worries, we'll give you step by step instructions.
 
 <h2>First Setup</h2>
