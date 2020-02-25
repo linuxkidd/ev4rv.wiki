@@ -24,7 +24,13 @@ This is the configuration for your EVSE Power Limiting:
 <li><strong>Trip Margin</strong> - This is the margin left-over to prevent overheating the breaker or tripping the breaker during sudden RV load increases.  Note that breakers are only rated for 80% of their stated load under continuous high current usage.  This means you should leave this value at 10 or more for a 50 amp shore power breaker.</li>
 </ul>
 This area also shows the RV Maximum Current in use, the proposed EVSE Limit, and the EVSE's response, Pilot signal, and how much current your EV is pulling (EVSE Current).<br />
-<strong>Note:</strong> The <code>RV Max Current</code>, <code>EVSE Limit</code>, and <code>EVSE Response</code> value will update every second.  However, the <code>EVSE Currnet</code> and <code>EVSE Pilot</code> values will only update once per minute.  Thus, they will lag behind the <code>EVSE Limit</code> being displayed.  Don't be alarmed by this behavior.  The <code>EVSE Response</code> should closely follow the <code>EVSE Limit</code> and should be used to confirm successful setting.
+<strong>Note:</strong>
+<ul>
+<li>The <code>RV Max Current</code>, <code>EVSE Limit</code>, and <code>EVSE Response</code> value will update every second.</li>
+<li>However, the <code>EVSE Currnet</code> and <code>EVSE Pilot</code> values will only update once per minute.</li>
+<li>Thus, they will lag behind the <code>EVSE Limit</code> being displayed.</li>
+<li> Don't be alarmed by this behavior.  The <code>EVSE Response</code> should closely follow the <code>EVSE Limit</code> and should be used to confirm successful setting.</li>
+</ul>
 <hr /><img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Current_History.jpg" alt="EV4RV Current History"/><br />
 This area provides a graph of the last 30 minutes of Current usage for Leg 1, Leg 2 and your OpenEVSE.  Also reported here is the Charge Rate of your EVSE in Miles per Hour, how much energy has been added in kW and Miles.  The reset button clears the 'Added' section.
 </li>
@@ -40,7 +46,12 @@ This page allows configuring the efficiency of your EV.  This setting is critica
 <hr />
 <strong>And the 'Logs' page contains:</strong><br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Settings"/><br />
-Here you'll find notices of instances where the CircuitSetup Energy Monitor may have disconnected.  As a safety feature, if there are no readings for 30 seconds, EV4RV disables the OpenEVSE power output to prevent tripping the breaker in absence of data.
+Here you'll find notices of instances where the CircuitSetup Energy Monitor may have disconnected.  
+<strong>NOTE:</strong>
+<ul>
+<li>If the EV4RV software doesn't receive an update from the Coach Energy Monitor device for 30 seconds, it will disable the OpenEVSE so that your vehicle stops charging and prevents tripping the power pedestal breaker.</li>
+<li>Once readings return, EV4RV will automatically re-enabled charging on the OpenEVSE.</li>
+</ul>
 
 <div width=100% align=center>
 <table>
