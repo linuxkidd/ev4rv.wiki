@@ -71,11 +71,16 @@ network={
  	<li>SSH to the Raspberry Pi
 <ul>
  	<li>On Windows, launch 'Putty', and enter the IP address from step 13, and click 'Connect'</li>
- 	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code>
+ 	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code> and press 'Enter'
 <ul>
  	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code></li>
- 	<li>Don't forget to press enter on the 'ssh' command.</li>
 </ul>
+<strong>NOTE:</strong> You will be presented with a warning similar to:
+<pre><code>The authenticity of host '192.168.1.5' can't be established.
+ECDSA key fingerprint is SHA256:JUY+7Gasdf4aIoiLK8asdfasd4535ga.
+Are you sure you want to continue connecting (yes/no/[fingerprint])?
+</code></pre>
+Type: <code>yes</code> and press 'Enter'
 </li>
  	<li>Use the Username: pi</li>
  	<li>Use the Password: raspberry</li>
