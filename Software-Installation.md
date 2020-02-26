@@ -84,7 +84,7 @@ network={
 </li>
  	<li>Update the Raspbian OS using the following commands:<br />
 <code>sudo apt update &amp;&amp; sudo apt -y upgrade</code></li>
- 	<li>Install EV4RV:<br />
+ 	<li>Install EV4RV by copying/pasting each line below and pressing 'Enter' after each line:<br />
 <pre><code>wget https://github.com/linuxkidd/ev4rv/raw/master/Install_EV4RV_base.sh
 chmod 755 Install_EV4RV_base.sh
 ./Install_EV4RV_base.sh</code></pre></li>
