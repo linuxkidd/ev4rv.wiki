@@ -38,7 +38,7 @@
  	<li>If using Windows, it may prompt you to format part of the SD card, ignore it and close the format dialog.</li>
  	<li>Create two files on the 'boot' partition of the SD card:
 <ol style="list-style-type: lower-alpha;">
- 	<li>First, create a file named 'ssh'.
+ 	<li>First, create an empty file named 'ssh'.  This enables us to connect into the Raspberry Pi over the network instead of using a monitor and keyboard.
 <strong>Note:</strong> On Windows, the easiest way to accomplish this is to open 'notepad', then click 'File' -&gt; 'Save as', browse to the 'boot' partition and in the 'Filename' area, type "ssh" (including the double quotes), otherwise, the file will end up having a .txt extension if you do not use the double-quotes.</li>
  	<li>Second, create a file named <code>wpa_supplicant.conf</code> on the 'boot' partition of the SD card.
 <ul>
