@@ -7,6 +7,11 @@
 </table>
 </div>
 
+<h3>Data usage warning</h3>
+The installation of EV4RV requires several downloads, including flashing software, the base OS, all OS updates, underlying software and finally, the small amount of code that is specific to EV4RV.  All in, somewhere in the neighborhood of 500mb or more may be possible.  Be cautious of the download limits on your hotspot or other internet access method.<br />
+<br />
+Further, some of the steps may take quite a while to complete as the download could take a considerable amount of time on slower internet links.  Please be patient.
+
 <h3>Software Installation Procedure</h3>
 <ol>
  	<li>Insert the microSD card into your computer
@@ -61,7 +66,7 @@ network={
  	<li>Safely remove the microSD card from your computer</li>
  	<li>Insert the microSD card into the Raspberry Pi</li>
  	<li>Power up the Raspberry Pi</li>
- 	<li>After a couple of minutes, look for the Raspberry Pi on your network
+ 	<li>After a couple of minutes, look for the Raspberry Pi on your network and <strong>write down the IP address</strong>
 <ul>
  	<li>The easiest method is to log into your WiFi router or Hotspot and look at the 'Clients' list.</li>
  	<li>For Windows, you may use <a href="https://www.advanced-ip-scanner.com/">Advanced IP Scanner</a> software for free and look for 'Raspberry Pi Foundation' in the 'Manufacturer' field after a scan completes.</li>
@@ -87,7 +92,8 @@ connection.
 Click 'Yes' to continue.</li>
  	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code> and press 'Enter'
 <ul>
- 	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code></li>
+ 	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code>.<br />
+<strong>Example:</strong> <code>ssh pi@192.168.1.5</code></li>
 </ul>
 <strong>NOTE:</strong> You will be presented with a warning similar to:
 <pre><code>The authenticity of host '192.168.1.5' can't be established.
@@ -100,16 +106,39 @@ Type: <code>yes</code> and press 'Enter'
  	<li>Use the Password: raspberry</li>
 </ul>
 </li>
-        <li>If you used <code>raspberrypi.local</code> to connect to the Pi, now is the time to find the actual assigned IP address.  To do so, type:<br />
+        <li>You should now be at a command prompt, like:<br />
+<pre><code>Linux raspberrypi 4.19.75+ #1270 Tue Sep 24 18:38:54 BST 2019 armv6l
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+
+SSH is enabled and the default password for the 'pi' user has not been changed.
+This is a security risk - please login as the 'pi' user and type 'passwd' to set a new password.
+
+pi@raspberrypi:~ $</code></pre>
+        <li>If you used <code>raspberrypi.local</code> to connect to the Pi, now is the time to find the actual assigned IP address and <strong>write it down</strong>.  To do so, type:<br />
 <code>ip a s wlan0</code><br />
 Press 'Enter' and look for the <code>inet</code> line to identify the address<br />
-( example: <code>inet 192.168.1.5/24...</code> The IP is 192.168.1.5 )</li>
+<strong>Example:</strong>
+<pre><code>pi@raspberrypi:~ $ ip a s wlan0
+2: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether b8:27:eb:ff:ff:ff brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.5/24 brd 192.168.1.255 scope global dynamic noprefixroute wlan0
+       valid_lft 1414sec preferred_lft 1234sec
+    inet6 fe80::5652:5c8d:743b:c292/64 scope link 
+       valid_lft forever preferred_lft forever</code></pre>
+</code></pre>
+The IP is <code>192.168.1.5</code></li>
  	<li>Update the Raspbian OS using the following commands:<br />
 <code>sudo apt update &amp;&amp; sudo apt -y upgrade</code></li>
  	<li>Install EV4RV by copying/pasting each line below and pressing 'Enter' after each line:<br />
 <pre><code>wget https://github.com/linuxkidd/ev4rv/raw/master/Install_EV4RV_base.sh
 chmod 755 Install_EV4RV_base.sh
-./Install_EV4RV_base.sh</code></pre><br />
+./Install_EV4RV_base.sh</code></pre>
 <i>Note:</i> This step will take a while and may produce warnings from time to time.  Please be patient.</li>
  	<li>Once complete, wait about 3 minutes, then point your web browser to the Pi's IP address determined by step 13 (or 14).<br />
 <strong>Example:</strong> http://192.168.1.5</li>
