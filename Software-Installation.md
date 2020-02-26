@@ -97,7 +97,7 @@ Press 'Enter' and look for the <code>inet</code> line to identify the address<br
 chmod 755 Install_EV4RV_base.sh
 ./Install_EV4RV_base.sh</code></pre><br />
 <i>Note:</i> This step will take a while and may produce warnings from time to time.  Please be patient.</li>
- 	<li>Once complete, wait about 3 minutes, then point your web browser to the Pi's IP address determined by step 13.<br />
+ 	<li>Once complete, wait about 3 minutes, then point your web browser to the Pi's IP address determined by step 13 (or 14).<br />
 <strong>Example:</strong> http://192.168.1.5</li>
 </ol>
 <div width=100% align=center>
