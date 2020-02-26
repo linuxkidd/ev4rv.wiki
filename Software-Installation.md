@@ -142,6 +142,8 @@ chmod 755 Install_EV4RV_base.sh
 <i>Note:</i> This step will take a while and may produce warnings from time to time.  Please be patient.</li>
  	<li>Once complete, wait about 3 minutes, then point your web browser to the Pi's IP address determined by step 13 (or 14).<br />
 <strong>Example:</strong> http://192.168.1.5</li>
+<li>If all went well, after a moment, your browser should display the EV4RV screen, like this!<br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Main_Screen.jpg" alt="EV4RV Screenshot"></li>
 </ol>
 <div width=100% align=center>
 <table>
