@@ -70,7 +70,21 @@ network={
 </li>
  	<li>SSH to the Raspberry Pi
 <ul>
- 	<li>On Windows, launch 'Putty', and enter the IP address from step 13, and click 'Connect'</li>
+ 	<li>On Windows, launch 'Putty', and enter the IP address from step 13, and click 'Connect'<br />
+<strong>NOTE:</strong> You will be presented with a warning dialog similar to:
+<pre><code>The server's host key is not cached in the registry. You
+have no guarantee that the server is the computer you
+think it is.
+The server's ssh-ed25519 key fingerprint is:
+ssh-ed25519 256 15:8a:1c:23:9f:7a:91:49:ea:55:3a:70:a7:01:4e:1f
+If you trust this host, hit Yes to add the key to
+PuTTY's cache and carry on connecting.
+If you want to carry on connecting just once, without
+adding the key to the cache, hit No.
+If you do not trust this host, hit Cancel to abandon the
+connection.
+</code></pre>
+Click 'Yes' to continue.</li>
  	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code> and press 'Enter'
 <ul>
  	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code></li>
