@@ -65,8 +65,7 @@ network={
 <ul>
  	<li>The easiest method is to log into your WiFi router or Hotspot and look at the 'Clients' list.</li>
  	<li>For Windows, you may use <a href="https://www.advanced-ip-scanner.com/">Advanced IP Scanner</a> software for free and look for 'Raspberry Pi Foundation' in the 'Manufacturer' field after a scan completes.</li>
- 	<li>For Mac OS, you can initially use the name <code>raspberrypi.local</code> instead of the IP. Once connected, you can confirm the IP address by typing <code>ip a s wlan0</code> and looking for the <code>inet</code> line to identify the address
-( example: <code>inet 192.168.1.5/24...</code> The IP is 192.168.1.5 )</li>
+ 	<li>For Mac OS, you can initially use the name <code>raspberrypi.local</code> instead of the IP.</li>
 </ul>
 </li>
  	<li>SSH to the Raspberry Pi
@@ -78,10 +77,14 @@ network={
  	<li>Don't forget to press enter on the 'ssh' command.</li>
 </ul>
 </li>
- 	<li>Use the Username pi</li>
- 	<li>Use the Password raspberry</li>
+ 	<li>Use the Username: pi</li>
+ 	<li>Use the Password: raspberry</li>
 </ul>
 </li>
+        <li>If you used <code>raspberrypi.local</code> to connect to the Pi, now is the time to find the actual assigned IP address.  To do so, type:<br />
+<code>ip a s wlan0</code><br />
+Press 'Enter' and look for the <code>inet</code> line to identify the address<br />
+( example: <code>inet 192.168.1.5/24...</code> The IP is 192.168.1.5 )</li>
  	<li>Update the Raspbian OS using the following commands:<br />
 <code>sudo apt update &amp;&amp; sudo apt -y upgrade</code></li>
  	<li>Install EV4RV by copying/pasting each line below and pressing 'Enter' after each line:<br />
