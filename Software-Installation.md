@@ -95,8 +95,9 @@ Press 'Enter' and look for the <code>inet</code> line to identify the address<br
  	<li>Install EV4RV by copying/pasting each line below and pressing 'Enter' after each line:<br />
 <pre><code>wget https://github.com/linuxkidd/ev4rv/raw/master/Install_EV4RV_base.sh
 chmod 755 Install_EV4RV_base.sh
-./Install_EV4RV_base.sh</code></pre></li>
- 	<li>Once complete, point your web browser to the Pi's IP address determined by step 13.<br />
+./Install_EV4RV_base.sh</code></pre><br />
+<i>Note:</i> This step will take a while and may produce warnings from time to time.  Please be patient.</li>
+ 	<li>Once complete, wait about 3 minutes, then point your web browser to the Pi's IP address determined by step 13.<br />
 <strong>Example:</strong> http://192.168.1.5</li>
 </ol>
 <div width=100% align=center>
