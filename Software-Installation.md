@@ -18,7 +18,7 @@
  	<li>Download the following:
 <ul>
  	<li>Etcher from <a href="https://www.balena.io/etcher/">Balena</a></li>
- 	<li>Raspbian Lite from <a href="https://www.raspberrypi.org/downloads/raspbian/">Raspbian Download</a>
+ 	<li>Raspbian Lite from <a href="https://www.raspberrypi.org/downloads/raspbian/">Raspbian Download</a><br /><i>Note:</i> Currently, the Raspbian version is 'Buster', thus the download is titiled 'Raspbian Buster Lite', but this will change over time.
 <ul>
  	<li>Use the 'Download ZIP' link</li>
 </ul>
