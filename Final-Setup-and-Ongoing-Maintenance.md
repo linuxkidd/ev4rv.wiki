@@ -31,13 +31,13 @@ This area also shows the RV Maximum Current in use, the proposed EVSE Limit, and
 <li>Thus, they will lag behind the <code>EVSE Limit</code> being displayed.</li>
 <li> Don't be alarmed by this behavior.  The <code>EVSE Response</code> should closely follow the <code>EVSE Limit</code> and should be used to confirm successful setting.</li>
 </ul>
-<hr /><img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Current_History.jpg" alt="EV4RV Current History"/><br />
+<hr /><img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Stats.jpg" alt="EV4RV Stats"/><br />
 This area provides a graph of the last 30 minutes of Current usage for Leg 1, Leg 2 and your OpenEVSE.  Also reported here is the Charge Rate of your EVSE in Miles per Hour, how much energy has been added in kW and Miles.  The reset button clears the 'Added' section.
 </li>
 </ol>
 <h2>Is that it?</h2>
 <strong>Almost...</strong><br />
-There are two more screens accessed via the menu.  To open the menu, click or touch the 3 horizontal bars at the top right.<br />
+There are three more screens accessed via the menu.  To open the menu, click or touch the 3 horizontal bars at the top right.<br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Menu.jpg" alt="EV4RV Menu"/>
 <hr />
 <strong>On the 'System' page, you'll find:</strong><br />
