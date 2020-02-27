@@ -41,11 +41,11 @@ There are two more screens accessed via the menu.  To open the menu, click or to
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Menu.jpg" alt="EV4RV Menu"/>
 <hr />
 <strong>On the 'Settings' page, you'll find:</strong><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-EV_Settings.jpg" alt="EV4RV Settings"/><br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-System.jpg" alt="EV4RV System"/><br />
 This page allows configuring the efficiency of your EV.  This setting is critical for the charge 'Miles per Hour' estimation to be accurate.
 <hr />
 <strong>And the 'Logs' page contains:</strong><br />
-<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Settings"/><br />
+<img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Logs"/><br />
 Here you'll find notices of instances where the CircuitSetup Energy Monitor may have disconnected.  
 <strong>NOTE:</strong>
 <ul>
