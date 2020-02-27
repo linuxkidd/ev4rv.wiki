@@ -42,7 +42,7 @@ There are three more screens accessed via the menu.  To open the menu, click or 
 <hr />
 <strong>On the 'Graphs' page... <br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Current_History.jpg" alt="EV4RV Current History"/><br />
-This page allows you to see the current history for the past 1 hour.  This includes the Current usage for Leg 1, Leg 2 of your RV as well as current usage of your OpenEVSE.  This will be useful to screenshot should you need to convince an RV Park electrician that you really weren't drawing too much current when a weak breaker trips.
+This page allows you to see the current history for the past 30 minutes.  This includes the Current usage for Leg 1, Leg 2 of your RV as well as current usage of your OpenEVSE.  This will be useful to screenshot should you need to convince an RV Park electrician that you really weren't drawing too much current when a weak breaker trips.
 <hr />
 <strong>On the 'System' page, you'll find:</strong><br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-System.jpg" alt="EV4RV System"/><br />
