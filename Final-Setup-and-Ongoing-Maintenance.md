@@ -40,9 +40,9 @@ This area provides a graph of the last 30 minutes of Current usage for Leg 1, Le
 There are two more screens accessed via the menu.  To open the menu, click or touch the 3 horizontal bars at the top right.<br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Menu.jpg" alt="EV4RV Menu"/>
 <hr />
-<strong>On the 'Settings' page, you'll find:</strong><br />
+<strong>On the 'System' page, you'll find:</strong><br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-System.jpg" alt="EV4RV System"/><br />
-This page allows configuring the efficiency of your EV.  This setting is critical for the charge 'Miles per Hour' estimation to be accurate.
+This page allows configuring the efficiency of your EV, checking for and applying updates as well as rebooting or shutting down the EV4RV system.  The EV efficiency setting is critical for the charge 'Miles per Hour' estimation to be accurate.
 <hr />
 <strong>And the 'Logs' page contains:</strong><br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Logs.jpg" alt="EV4RV Logs"/><br />
