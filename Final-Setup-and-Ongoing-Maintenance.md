@@ -10,7 +10,7 @@ Congratulations on making it this far!  Believe it or not, you're pretty well do
 
 <ol>
 <li>In your web browser, navigate to the Raspberry Pi IP address.<br />
-<strong>Example:</strong> http://192.168.1.1</li>
+<strong>Example:</strong> http://192.168.1.5</li>
 <li>After a moment, you should see a screen similar to this:<br />
 <img src="/linuxkidd/ev4rv/raw/master/images/EV4RV/EV4RV-Main_Screen.jpg" alt="EV4RV Screenshot"></li>
 <li>Let's go through each section one at a time:
