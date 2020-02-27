@@ -90,7 +90,7 @@ If you do not trust this host, hit Cancel to abandon the
 connection.
 </code></pre>
 Click 'Yes' to continue.</li>
- 	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh IP</code> and press 'Enter'
+ 	<li>On Linux or Mac, launch 'Terminal', then type: <code>ssh pi@IP</code> and press 'Enter'
 <ul>
  	<li>Where 'IP' is the ip from step 13 or the hostname <code>raspberrypi.local</code>.<br />
 <strong>Example:</strong> <code>ssh pi@192.168.1.5</code></li>
