@@ -12,6 +12,10 @@ The installation of EV4RV requires several downloads, including flashing softwar
 <br />
 Further, some of the steps may take quite a while to complete as the download could take a considerable amount of time on slower internet links.  Please be patient.
 
+<h4>David's Software Installation Walk through</h4>
+<a href='https://www.youtube.com/watch?v=3flAuTf0OTA'><img src='https://img.youtube.com/vi/3flAuTf0OTA/0.jpg' alt='Davids Software Installation Walk through video thumbnail'></a>
+<br />
+
 <h3>Software Installation Procedure</h3>
 <ol>
  	<li>Insert the microSD card into your computer
