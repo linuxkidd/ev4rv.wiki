@@ -45,6 +45,9 @@ So, what to do?  Could you safely power the coach AND charge your EV from the s
 
 You can use the <strong>Table of Contents</strong> at the right to see more details.
 
+<h4>EV4RV Introduction Video</h4>
+<a href='https://www.youtube.com/watch?v=IPyFwH-hJbo'><img src='https://img.youtube.com/vi/IPyFwH-hJbo/0.jpg'></a>
+
 <div width=100% align=center>
 <table>
   <tr>
