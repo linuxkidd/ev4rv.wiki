@@ -15,13 +15,20 @@
             <li>This <strong>CAN NOT</strong> be campground WiFi.  You must use a separate network internal to your RV for this to work properly.</li>
         </ul>
  	</li>
- 	<li><a href="https://circuitsetup.us/index.php/product/split-single-phase-real-time-whole-house-energy-meter-kit-programmed-esp32-2-cts-abs-box/">CircuitSetup Split Single Phase Real Time Whole House Energy Monitor Kit</a>
-<ul>
- 	<li>Be sure to include the '9v AC Transformer' -- Note that this is AC, not DC powered.</li>
- 	<li>This device allows for monitoring of the RV's power usage.</li>
- 	<li>Are there other options? Oh ya... but this is the easiest to use for most people and is what the software and processes below are based on.</li>
-</ul>
-</li>
+ 	<li>A current monitor system capable of measuring up to 50 amps, split phase. This device allows for monitoring of the RV's power usage.<br />
+There are two supported options at this time, both work very well but availability may dictate one vs the other.
+ 	<ul>
+	 	<li><a href="https://circuitsetup.us/index.php/product/split-single-phase-real-time-whole-house-energy-meter-kit-programmed-esp32-2-cts-abs-box/">CircuitSetup Split Single Phase Real Time Whole House Energy Monitor Kit</a>
+		<ul>
+		 	<li>Be sure to include the '9v AC Transformer' -- Note that this is AC, not DC powered.</li>
+		</ul>
+		</li>
+		<li><a href="https://shopusa.shelly.cloud/shelly-em-50a-clamp-wifi-smart-home-automation#201">Shelly EM with 2 x 50A Clamp</a>
+		<ul>
+			<li>Note this unit has an internal power supply, but you'll need to provide a connection for power -- An old exension cord works well for this.</li>
+			<li>The white 'Neutral' wire should be connected to the N terminal, and the black 'Hot' wire should be connected to the L terminal.</li>
+		</ul>
+	</ul></li>
  	<li><a href="https://store.openevse.com/products/advanced-station">OpenEVSE Advanced Charging Station</a>
 <ul>
  	<li>You must have the 'Advanced' version so that it has integrated WiFi.</li>
