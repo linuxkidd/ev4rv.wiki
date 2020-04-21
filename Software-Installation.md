@@ -73,8 +73,13 @@ network={
  	<li>After a couple of minutes, look for the Raspberry Pi on your network and <strong>write down the IP address</strong>
 <ul>
  	<li>The easiest method is to log into your WiFi router or Hotspot and look at the 'Clients' list.</li>
- 	<li>For Windows, you may use <a href="https://www.advanced-ip-scanner.com/">Advanced IP Scanner</a> software for free and look for 'Raspberry Pi Foundation' in the 'Manufacturer' field after a scan completes.</li>
- 	<li>For Mac OS, you can initially use the name <code>raspberrypi.local</code> instead of the IP.</li>
+ 	<li>For <a href="https://angryip.org/download/#linux">Linux</a>, <a href="https://angryip.org/download/#mac">Mac OS</a>, or <a href="https://angryip.org/download/#windows">Windows</a>, you may also use <a href="https://angryip.org/download/">AngryIP Scanner</a> software for free. Before you scan:
+ 	<ul><li>From the menu, click <code>Tools</code> -> <code>Fetchers</code>
+ 	    <li>Select <code>MAC Vendor</code> under <code>Available fetchers</code>
+ 	    <li>Then click the left arrow button between the two sections to move it under the <code>Selected fetchers</code>
+ 	    <li>Then click <code>OK</code> and begin the scan by clicking the green <code>Start</code> button.
+ 	    <li>After the scan completes, look for <code>Raspberry Pi Foundation</code> in the <code>MAC Vendor</code> column.</li>
+        </ul></li>
 </ul>
 </li>
  	<li>SSH to the Raspberry Pi
