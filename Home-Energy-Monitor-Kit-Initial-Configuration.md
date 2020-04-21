@@ -6,7 +6,7 @@
   </tr>
 </table>
 </div>
-In order for the software on the Raspberry Pi to have access to the current readings for your coach, you must configure the current monitor to connect to your existing WiFi and provide it with the Raspberry Pi's IP address and MQTT topic.  If that sounds like Greek, no worries, we'll give you step by step instructions.  If you're using the <a href="#circuitsetup">CircuitSetup device</a>, keep reading.  If you're using the <a href="#shellyem">ShellyEM</a>, click <a href="#shelly">here</a> to jump to that section of the document.
+In order for the software on the Raspberry Pi to have access to the current readings for your coach, you must configure the current monitor to connect to your existing WiFi and provide it with the Raspberry Pi's IP address and MQTT topic.  If that sounds like Greek, no worries, we'll give you step by step instructions.  If you're using the <a href="#circuitsetup">CircuitSetup device</a>, keep reading.  If you're using the <a href="#shellyem">ShellyEM</a>, click <a href="#shellyem">here</a> to jump to that section of the document.
 
 <a name="circuitsetup"></a>
 <h2>CircuitSetup Initial Configuration</h2>
