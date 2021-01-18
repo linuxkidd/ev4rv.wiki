@@ -27,7 +27,7 @@ This area also shows the RV Maximum Current in use, the proposed EVSE Limit, and
 <strong>Note:</strong>
 <ul>
 <li>The <code>RV Max Current</code>, <code>EVSE Limit</code>, and <code>EVSE Response</code> value will update every second.</li>
-<li>However, the <code>EVSE Currnet</code> and <code>EVSE Pilot</code> values will only update once per minute.</li>
+<li>However, the <code>EVSE Current</code> and <code>EVSE Pilot</code> values will only update once per minute.</li>
 <li>Thus, they will lag behind the <code>EVSE Limit</code> being displayed.</li>
 <li> Don't be alarmed by this behavior.  The <code>EVSE Response</code> should closely follow the <code>EVSE Limit</code> and should be used to confirm successful setting.</li>
 </ul>
