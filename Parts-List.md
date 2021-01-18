@@ -40,12 +40,12 @@ There are two supported options at this time, both work very well but availabili
 <ul>
  	<li><a href="https://amzn.to/363Blk5">Raspberry Pi Zero W Starter Kit</a>
 <ul>
- 	<li>The Pi Zero is sufficient to basic functionality, but isn't well suited for full <a href="https://github.com/emoncms/emoncms">local logging via EmonCMS</a>, however you can still use a paid account on the <a href="https://emoncms.org/">EmonCMS.org</a> site.</li>
+ 	<li>The Pi Zero is sufficient for basic functionality, but isn't well suited for full <a href="https://github.com/emoncms/emoncms">local logging via EmonCMS</a>, however you can still use a paid account on the <a href="https://emoncms.org/">EmonCMS.org</a> site.</li>
 </ul>
 </li>
  	<li><a href="https://amzn.to/2G4Dtxq">Raspberry Pi 4 Starter Kit</a>
 <ul>
- 	<li>The Pi 4 has plenty of power to basic functionality as well as local logging via EmonCMS.  Note that installation and configuration of EmonCMS is <a href="https://github.com/openenergymonitor/EmonScripts/blob/master/install/readme.md">well documented via this link</a>.</li>
+ 	<li>The Pi 4 has plenty of power for basic functionality as well as local logging via EmonCMS.  Note that installation and configuration of EmonCMS is <a href="https://github.com/openenergymonitor/EmonScripts/blob/master/install/readme.md">well documented via this link</a>.</li>
 </ul>
 </li>
  	<li>Technically, any computer that you want to keep on all the time, that can run an <a href="http://mqtt.org/">MQTT</a> server and <a href="https://nodered.org/">NodeRED</a> will work just fine. And if you knew what those services were before clicking their respective links, you can likely skip the Raspberry Pi and use whatever computer you like.</li>
