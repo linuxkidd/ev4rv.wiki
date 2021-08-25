@@ -5,7 +5,7 @@ There were a few issues with the 30 + 50 amp plug use.
 <ul>
  	<li>Many RV parks are not wired to support the use of both the 30 and 50 amp connections at the same time.
 <ul>
- 	<li>You see, the wire size needed to supply 80 amps to the pedestal is quite expensive, and RV parks often require very long runs to supply the sites.  Since RV park designers and engineers don't see have an expectation that both will be used, they tend to run smaller gauge wire to save installation costs for something that no one thinks is necessary in the first place.</li>
+ 	<li>You see, the wire size needed to supply 80 amps to the pedestal is quite expensive, and RV parks often require very long runs to supply the sites.  Since RV park designers and engineers don't have an expectation that both will be used, they tend to run smaller gauge wire to save installation costs for something that no one thinks is necessary in the first place.</li>
 </ul>
 </li>
  	<li>Many RV parks allocate a portion of the lot rental fee to cover expected electrical usage.
