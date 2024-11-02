@@ -69,7 +69,7 @@ There are two supported options at this time, both work very well but availabili
 <li><strong>Caution: Here be dragons!</strong><br />This type of wiring should only be performed by someone who's comfortable with handling high current electrical circuits.  If the most complex electrical thing you've done is replace a light bulb, you should stick with Option 1 or hire someone to do this part of the install.</li>
 <li>A <a href='https://amzn.to/2ljGvaB'>Load center for splitting power</a></li>
 <li>2 x <a href='https://amzn.to/2mzwPZt'>50 amp double pole breakers</a></li>
-<li>Miscellaneous <a href='https://www.homedepot.com/p/Southwire-By-the-Foot-6-3-Stranded-Romex-SIMpull-CU-NM-B-W-G-Wire-63950099/204632777'>Wire</a>, <a href='https://www.homedepot.com/p/1-in-Non-Metallic-NM-Twin-Screw-Clamp-Connector-90513/100113541'>Clamp connectors</a>, <a href='https://www.homedepot.com/p/Halex-3-4-in-ACC-Non-Metallic-Strain-Relief-Cord-Connector-27697/202077092'>Strain relief</a> and a NEMA 14-50 Receptacle, Box and way to make it water-tight(ish).</li>
+<li>Miscellaneous <a href='https://www.homedepot.com/p/Southwire-25-ft-6-3-Stranded-Romex-SIMpull-CU-NM-B-W-G-Wire-63950021/204839834'>Wire</a>, <a href='https://www.homedepot.com/p/1-in-Non-Metallic-NM-Twin-Screw-Clamp-Connector-90513/100113541'>Clamp connectors</a>, <a href='https://www.homedepot.com/p/Halex-3-4-in-ACC-Non-Metallic-Strain-Relief-Cord-Connector-27697/202077092'>Strain relief</a> and a NEMA 14-50 Receptacle, Box and way to make it water-tight(ish).</li>
 </ul>
 </li>
 </ul>
